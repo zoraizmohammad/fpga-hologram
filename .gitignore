@@ -2,3 +2,14 @@
 *.vvp
 *.o
 .venv/
+
+# python
+__pycache__/
+
+# macOS
+.DS_Store
+
+# vivado scratch output
+.Xil/
+*.jou
+*.log
